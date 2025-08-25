@@ -1,4 +1,8 @@
 <?php
+// Tingkatkan batas waktu eksekusi menjadi 5 menit (300 detik)
+// Ini penting untuk proses penjadwalan yang mungkin memakan waktu lama pada data besar.
+set_time_limit(300);
+
 require_once 'config/database.php';
 session_start();
 
